@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/978 [00:00<?, ?it/s]Loading weights: 100%|██████████| 978/978 [00:00<00:00, 35391.00it/s]
+fp32 P1 done
+fp32 P2 done
+fp32 P3 done
+Loading weights:   0%|          | 0/978 [00:00<?, ?it/s]Loading weights: 100%|██████████| 978/978 [00:00<00:00, 35790.26it/s]
+bf16 P1 done
+bf16 P2 done
+bf16 P3 done
+Loading weights:   0%|          | 0/978 [00:00<?, ?it/s]Loading weights: 100%|██████████| 978/978 [00:00<00:00, 37015.24it/s]
+bf16_forced P1 done
+bf16_forced P2 done
+bf16_forced P3 done

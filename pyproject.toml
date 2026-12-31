@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounding-dino-p150"
+version = "0.1.0"
+description = "Grounding DINO tiny (open-vocabulary detection) on a Tenstorrent Blackhole p150a: host code and checks"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4", "numpy", "safetensors", "transformers==5.12.1", "pillow"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["tt_gdino*"]
+
+[tool.pytest.ini_options]
+testpaths = ["code/tt_gdino/tests"]
+pythonpath = ["code", "tools"]
+markers = ["device: needs ttnn and a Tenstorrent device"]
+tmp_path_retention_policy = "failed"
+tmp_path_retention_count = 1
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E731", "E741"]

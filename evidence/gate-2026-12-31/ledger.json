@@ -1,0 +1,26 @@
+[
+ {
+  "step": "refs",
+  "attempt": 1,
+  "status": "complete",
+  "detail": null,
+  "start": "2026-12-31 17:13:45 +0900",
+  "end": "2026-12-31 17:14:17 +0900"
+ },
+ {
+  "step": "device",
+  "attempt": 1,
+  "status": "complete",
+  "detail": null,
+  "start": "2026-12-31 17:14:27 +0900",
+  "end": "2026-12-31 17:15:38 +0900"
+ },
+ {
+  "step": "score",
+  "attempt": 1,
+  "status": "complete",
+  "detail": null,
+  "start": "2026-12-31 17:15:47 +0900",
+  "end": "2026-12-31 17:15:48 +0900"
+ }
+]

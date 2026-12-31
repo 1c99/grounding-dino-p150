@@ -1,0 +1,1562 @@
+{
+ "verdict": "FAIL",
+ "passed": 77,
+ "rows_total": 78,
+ "not_scored": 0,
+ "dry_run": false,
+ "freeze_commit": "12ed480e4f8f5d8ec17e84e5d51636159db0ee52",
+ "environment": {
+  "host": "the test PC",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "transformers": "5.12.1",
+  "threads": 4,
+  "env": {
+   "MKL_CBWR": "AVX2,STRICT",
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "ONEDNN_MAX_CPU_ISA": "AVX2"
+  }
+ },
+ "score_commit": "3e291f30964e543b80f7017cc4b4e3481ce253fe",
+ "gates_sha256": "1f788a8bfb72a726317a18af0d3baf5c334801bfe9c26cdf3e025fd257ff2244",
+ "reference_commit": "3e291f30964e543b80f7017cc4b4e3481ce253fe",
+ "device_commit": "3e291f30964e543b80f7017cc4b4e3481ce253fe",
+ "device_environment": {
+  "ttnn": "0.81.0",
+  "tt_metal_commit": "18b718f8cc9c9f15ecec754e28489d1dc915dd81"
+ },
+ "device": {
+  "P1": {
+   "nonfinite": {
+    "dev": [],
+    "second": [],
+    "forced": []
+   },
+   "seconds_second_run_with_taps": 0.2920548019465059,
+   "equal_bytes": true
+  },
+  "P2": {
+   "nonfinite": {
+    "dev": [],
+    "second": [],
+    "forced": []
+   },
+   "seconds_second_run_with_taps": 0.2877543930662796,
+   "equal_bytes": true
+  },
+  "P3": {
+   "nonfinite": {
+    "dev": [],
+    "second": [],
+    "forced": []
+   },
+   "seconds_second_run_with_taps": 0.2849551809486002,
+   "equal_bytes": true
+  }
+ },
+ "rows": [
+  {
+   "picture": "P1",
+   "row": "S1",
+   "name": "vision_in",
+   "d_dev": 0.0006104106483894034,
+   "e_ref": 0.0007249300664475822,
+   "bound": 0.0010973950996713733,
+   "chance": null,
+   "device_value": 0.9993895893516106,
+   "bf16_value": 0.9992750699335524,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S2",
+   "name": "text_in",
+   "d_dev": 8.367234872741491e-07,
+   "e_ref": 3.0029756533656027e-06,
+   "bound": 1.4504463480048405e-05,
+   "chance": null,
+   "device_value": 0.9999991632765127,
+   "bf16_value": 0.9999969970243466,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S3",
+   "name": "enc_vision",
+   "d_dev": 0.00020117330410096557,
+   "e_ref": 0.00013537910637761996,
+   "bound": 0.00021306865956642994,
+   "chance": null,
+   "device_value": 0.999798826695899,
+   "bf16_value": 0.9998646208936224,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S4",
+   "name": "enc_text",
+   "d_dev": 2.0679174242976828e-06,
+   "e_ref": 9.39473843997174e-06,
+   "bound": 2.4092107659957608e-05,
+   "chance": null,
+   "device_value": 0.9999979320825757,
+   "bf16_value": 0.99999060526156,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S5",
+   "name": "enc_score",
+   "d_dev": 0.0002393452184616951,
+   "e_ref": 0.00026022109339740584,
+   "bound": 0.0004003316400961088,
+   "chance": null,
+   "device_value": 0.9997606547815383,
+   "bf16_value": 0.9997397789066026,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S6",
+   "name": "topk_overlap",
+   "d_dev": 0.008888888888888835,
+   "e_ref": 0.014444444444444482,
+   "bound": 0.022666666666666724,
+   "chance": null,
+   "device_value": 0.9911111111111112,
+   "bf16_value": 0.9855555555555555,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S7.1",
+   "name": "dec_logits_1",
+   "d_dev": 0.011800316551210499,
+   "e_ref": 0.012514904032370211,
+   "bound": 0.018782356048555316,
+   "chance": 0.09587462226793131,
+   "device_value": 0.9881996834487895,
+   "bf16_value": 0.9874850959676298,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S7.2",
+   "name": "dec_logits_2",
+   "d_dev": 0.005593214802232183,
+   "e_ref": 0.0059184308491839754,
+   "bound": 0.008887646273775963,
+   "chance": 0.06453215530208856,
+   "device_value": 0.9944067851977678,
+   "bf16_value": 0.994081569150816,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S7.3",
+   "name": "dec_logits_3",
+   "d_dev": 0.0070839089258579735,
+   "e_ref": 0.007988267329322674,
+   "bound": 0.01199240099398401,
+   "chance": 0.06162837954684308,
+   "device_value": 0.992916091074142,
+   "bf16_value": 0.9920117326706773,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S7.4",
+   "name": "dec_logits_4",
+   "d_dev": 0.013182458628148819,
+   "e_ref": 0.013477862265764085,
+   "bound": 0.020226793398646126,
+   "chance": 0.0742965765151592,
+   "device_value": 0.9868175413718512,
+   "bf16_value": 0.9865221377342359,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S7.5",
+   "name": "dec_logits_5",
+   "d_dev": 0.008504151763014,
+   "e_ref": 0.00907363917595172,
+   "bound": 0.01362045876392758,
+   "chance": 0.062385631465426084,
+   "device_value": 0.991495848236986,
+   "bf16_value": 0.9909263608240483,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S7.6",
+   "name": "dec_logits_6",
+   "d_dev": 0.014059731497391592,
+   "e_ref": 0.01530811516665953,
+   "bound": 0.022972172749989295,
+   "chance": 0.0869570555687883,
+   "device_value": 0.9859402685026084,
+   "bf16_value": 0.9846918848333405,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "S8",
+   "name": "boxes_raw",
+   "d_dev": 0.033533331006765366,
+   "e_ref": 0.03539782389998436,
+   "bound": 0.05509673584997654,
+   "chance": 0.18633650243282318,
+   "device_value": 0.033533331006765366,
+   "bf16_value": 0.03539782389998436,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "D1",
+   "name": "box_match",
+   "d_dev": 0.0,
+   "e_ref": 0.0,
+   "bound": 0.001,
+   "chance": null,
+   "device_value": 1.0,
+   "bf16_value": 1.0,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "D2",
+   "name": "matched_iou",
+   "d_dev": 0.003046315018638057,
+   "e_ref": 0.002874732343275954,
+   "bound": 0.006312098514913931,
+   "chance": null,
+   "device_value": 0.003046315018638057,
+   "bf16_value": 0.002874732343275954,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "D3",
+   "name": "score_diff",
+   "d_dev": 0.0074040889739990234,
+   "e_ref": 0.002840280532836914,
+   "bound": 0.006260420799255371,
+   "chance": null,
+   "device_value": 0.0074040889739990234,
+   "bf16_value": 0.002840280532836914,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "FAIL"
+  },
+  {
+   "picture": "P1",
+   "row": "F7.1",
+   "name": "dec_logits_1",
+   "d_dev": 0.00026063894106154173,
+   "e_ref": 0.00045440730898349546,
+   "bound": 0.0006916109634752432,
+   "chance": null,
+   "device_value": 0.9997393610589385,
+   "bf16_value": 0.9995455926910165,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "F7.2",
+   "name": "dec_logits_2",
+   "d_dev": 0.00044932305631628644,
+   "e_ref": 0.0008428881550406331,
+   "bound": 0.0012743322325609496,
+   "chance": null,
+   "device_value": 0.9995506769436837,
+   "bf16_value": 0.9991571118449594,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "F7.3",
+   "name": "dec_logits_3",
+   "d_dev": 0.0007857652935842063,
+   "e_ref": 0.0015498101643067752,
+   "bound": 0.002334715246460163,
+   "chance": null,
+   "device_value": 0.9992142347064158,
+   "bf16_value": 0.9984501898356932,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "F7.4",
+   "name": "dec_logits_4",
+   "d_dev": 0.0020715950003832306,
+   "e_ref": 0.003336655491004592,
+   "bound": 0.005014983236506888,
+   "chance": null,
+   "device_value": 0.9979284049996168,
+   "bf16_value": 0.9966633445089954,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "F7.5",
+   "name": "dec_logits_5",
+   "d_dev": 0.0016665850399260052,
+   "e_ref": 0.002503847182734553,
+   "bound": 0.00376577077410183,
+   "chance": null,
+   "device_value": 0.998333414960074,
+   "bf16_value": 0.9974961528172654,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "F7.6",
+   "name": "dec_logits_6",
+   "d_dev": 0.0027636104974113618,
+   "e_ref": 0.004784480939094338,
+   "bound": 0.007186721408641506,
+   "chance": null,
+   "device_value": 0.9972363895025886,
+   "bf16_value": 0.9952155190609057,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "F8",
+   "name": "boxes_raw",
+   "d_dev": 0.009013116359710693,
+   "e_ref": 0.012211248278617859,
+   "bound": 0.02031687241792679,
+   "chance": null,
+   "device_value": 0.009013116359710693,
+   "bf16_value": 0.012211248278617859,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "FD1",
+   "name": "box_match",
+   "d_dev": 0.0,
+   "e_ref": 0.0,
+   "bound": 0.001,
+   "chance": null,
+   "device_value": 1.0,
+   "bf16_value": 1.0,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "FD2",
+   "name": "matched_iou",
+   "d_dev": 0.0031921533838904503,
+   "e_ref": 0.0029972432198456245,
+   "bound": 0.006495864829768437,
+   "chance": null,
+   "device_value": 0.0031921533838904503,
+   "bf16_value": 0.0029972432198456245,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P1",
+   "row": "FD3",
+   "name": "score_diff",
+   "d_dev": 0.0037102500597635904,
+   "e_ref": 0.0024512112140655518,
+   "bound": 0.005676816821098328,
+   "chance": null,
+   "device_value": 0.0037102500597635904,
+   "bf16_value": 0.0024512112140655518,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S1",
+   "name": "vision_in",
+   "d_dev": 9.458052183064503e-05,
+   "e_ref": 0.0001450478547939671,
+   "bound": 0.00022757178219095063,
+   "chance": null,
+   "device_value": 0.9999054194781694,
+   "bf16_value": 0.999854952145206,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S2",
+   "name": "text_in",
+   "d_dev": 9.427855196530999e-07,
+   "e_ref": 3.1660115927811816e-06,
+   "bound": 1.4749017389171773e-05,
+   "chance": null,
+   "device_value": 0.9999990572144803,
+   "bf16_value": 0.9999968339884072,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S3",
+   "name": "enc_vision",
+   "d_dev": 0.00011357152445645724,
+   "e_ref": 0.00011036167659983498,
+   "bound": 0.00017554251489975247,
+   "chance": null,
+   "device_value": 0.9998864284755435,
+   "bf16_value": 0.9998896383234002,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S4",
+   "name": "enc_text",
+   "d_dev": 5.736532548428208e-06,
+   "e_ref": 1.2440382663569949e-05,
+   "bound": 2.8660573995354922e-05,
+   "chance": null,
+   "device_value": 0.9999942634674516,
+   "bf16_value": 0.9999875596173364,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S5",
+   "name": "enc_score",
+   "d_dev": 0.00037483865764575963,
+   "e_ref": 0.0005112388520317479,
+   "bound": 0.0007768582780476219,
+   "chance": null,
+   "device_value": 0.9996251613423542,
+   "bf16_value": 0.9994887611479683,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S6",
+   "name": "topk_overlap",
+   "d_dev": 0.008888888888888835,
+   "e_ref": 0.013333333333333308,
+   "bound": 0.020999999999999963,
+   "chance": null,
+   "device_value": 0.9911111111111112,
+   "bf16_value": 0.9866666666666667,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S7.1",
+   "name": "dec_logits_1",
+   "d_dev": 0.025059889531555468,
+   "e_ref": 0.024161564471223196,
+   "bound": 0.0362523467068348,
+   "chance": 0.1900589346822853,
+   "device_value": 0.9749401104684445,
+   "bf16_value": 0.9758384355287768,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S7.2",
+   "name": "dec_logits_2",
+   "d_dev": 0.013829478127886263,
+   "e_ref": 0.013941525307126557,
+   "bound": 0.020922287960689834,
+   "chance": 0.1488795488815562,
+   "device_value": 0.9861705218721137,
+   "bf16_value": 0.9860584746928734,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S7.3",
+   "name": "dec_logits_3",
+   "d_dev": 0.01736034343632431,
+   "e_ref": 0.017858440489158967,
+   "bound": 0.02679766073373845,
+   "chance": 0.13261048986503732,
+   "device_value": 0.9826396565636757,
+   "bf16_value": 0.982141559510841,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S7.4",
+   "name": "dec_logits_4",
+   "d_dev": 0.022551342924161277,
+   "e_ref": 0.023113365467326674,
+   "bound": 0.034680048200990014,
+   "chance": 0.13292837573599958,
+   "device_value": 0.9774486570758387,
+   "bf16_value": 0.9768866345326733,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S7.5",
+   "name": "dec_logits_5",
+   "d_dev": 0.01762293408798965,
+   "e_ref": 0.017644432397125542,
+   "bound": 0.026476648595688313,
+   "chance": 0.10876966065788707,
+   "device_value": 0.9823770659120103,
+   "bf16_value": 0.9823555676028745,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S7.6",
+   "name": "dec_logits_6",
+   "d_dev": 0.04210731329763473,
+   "e_ref": 0.0438532922034508,
+   "bound": 0.0657899383051762,
+   "chance": 0.19381469252804429,
+   "device_value": 0.9578926867023653,
+   "bf16_value": 0.9561467077965492,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "S8",
+   "name": "boxes_raw",
+   "d_dev": 0.043215613812208176,
+   "e_ref": 0.042229942977428436,
+   "bound": 0.06534491446614266,
+   "chance": 0.1869688630104065,
+   "device_value": 0.043215613812208176,
+   "bf16_value": 0.042229942977428436,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "D1",
+   "name": "box_match",
+   "d_dev": 0.0,
+   "e_ref": 0.0,
+   "bound": 0.001,
+   "chance": null,
+   "device_value": 1.0,
+   "bf16_value": 1.0,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "D2",
+   "name": "matched_iou",
+   "d_dev": 0.0016293859348551765,
+   "e_ref": 0.0030385150080363132,
+   "bound": 0.00655777251205447,
+   "chance": null,
+   "device_value": 0.0016293859348551765,
+   "bf16_value": 0.0030385150080363132,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "D3",
+   "name": "score_diff",
+   "d_dev": 0.0013578236103057861,
+   "e_ref": 0.002472221851348877,
+   "bound": 0.0057083327770233155,
+   "chance": null,
+   "device_value": 0.0013578236103057861,
+   "bf16_value": 0.002472221851348877,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F7.1",
+   "name": "dec_logits_1",
+   "d_dev": 0.0005215239074179978,
+   "e_ref": 0.0010191538600230476,
+   "bound": 0.0015387307900345715,
+   "chance": null,
+   "device_value": 0.999478476092582,
+   "bf16_value": 0.998980846139977,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F7.2",
+   "name": "dec_logits_2",
+   "d_dev": 0.0008014273620103873,
+   "e_ref": 0.0013878547486789738,
+   "bound": 0.002091782123018461,
+   "chance": null,
+   "device_value": 0.9991985726379896,
+   "bf16_value": 0.998612145251321,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F7.3",
+   "name": "dec_logits_3",
+   "d_dev": 0.0015334891699829711,
+   "e_ref": 0.0029683131223116055,
+   "bound": 0.004462469683467408,
+   "chance": null,
+   "device_value": 0.998466510830017,
+   "bf16_value": 0.9970316868776884,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F7.4",
+   "name": "dec_logits_4",
+   "d_dev": 0.0031296045403591544,
+   "e_ref": 0.004506882938542289,
+   "bound": 0.0067703244078134335,
+   "chance": null,
+   "device_value": 0.9968703954596408,
+   "bf16_value": 0.9954931170614577,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F7.5",
+   "name": "dec_logits_5",
+   "d_dev": 0.003061732135238193,
+   "e_ref": 0.0039234124790086256,
+   "bound": 0.005895118718512938,
+   "chance": null,
+   "device_value": 0.9969382678647618,
+   "bf16_value": 0.9960765875209914,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F7.6",
+   "name": "dec_logits_6",
+   "d_dev": 0.00991372484160713,
+   "e_ref": 0.01255685595363032,
+   "bound": 0.01884528393044548,
+   "chance": null,
+   "device_value": 0.9900862751583929,
+   "bf16_value": 0.9874431440463697,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "F8",
+   "name": "boxes_raw",
+   "d_dev": 0.011446511372923851,
+   "e_ref": 0.014653733931481838,
+   "bound": 0.02398060089722276,
+   "chance": null,
+   "device_value": 0.011446511372923851,
+   "bf16_value": 0.014653733931481838,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "FD1",
+   "name": "box_match",
+   "d_dev": 0.0,
+   "e_ref": 0.0,
+   "bound": 0.001,
+   "chance": null,
+   "device_value": 1.0,
+   "bf16_value": 1.0,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "FD2",
+   "name": "matched_iou",
+   "d_dev": 0.00143719308946344,
+   "e_ref": 0.002663077009136927,
+   "bound": 0.005994615513705391,
+   "chance": null,
+   "device_value": 0.00143719308946344,
+   "bf16_value": 0.002663077009136927,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P2",
+   "row": "FD3",
+   "name": "score_diff",
+   "d_dev": 0.003209918737411499,
+   "e_ref": 0.0041610002517700195,
+   "bound": 0.00824150037765503,
+   "chance": null,
+   "device_value": 0.003209918737411499,
+   "bf16_value": 0.0041610002517700195,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S1",
+   "name": "vision_in",
+   "d_dev": 0.00012533406686909832,
+   "e_ref": 0.00018238988903540587,
+   "bound": 0.00028358483355310883,
+   "chance": null,
+   "device_value": 0.9998746659331309,
+   "bf16_value": 0.9998176101109646,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S2",
+   "name": "text_in",
+   "d_dev": 1.1342458017260526e-06,
+   "e_ref": 3.6534856704406593e-06,
+   "bound": 1.5480228505660988e-05,
+   "chance": null,
+   "device_value": 0.9999988657541983,
+   "bf16_value": 0.9999963465143296,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S3",
+   "name": "enc_vision",
+   "d_dev": 8.12576820071742e-05,
+   "e_ref": 0.00010316791808007153,
+   "bound": 0.0001647518771201073,
+   "chance": null,
+   "device_value": 0.9999187423179928,
+   "bf16_value": 0.9998968320819199,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S4",
+   "name": "enc_text",
+   "d_dev": 2.2816026591376826e-06,
+   "e_ref": 1.0817361939308157e-05,
+   "bound": 2.6226042908962234e-05,
+   "chance": null,
+   "device_value": 0.9999977183973409,
+   "bf16_value": 0.9999891826380607,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S5",
+   "name": "enc_score",
+   "d_dev": 0.00021356701099772835,
+   "e_ref": 0.0004032104802813574,
+   "bound": 0.0006148157204220362,
+   "chance": null,
+   "device_value": 0.9997864329890023,
+   "bf16_value": 0.9995967895197186,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S6",
+   "name": "topk_overlap",
+   "d_dev": 0.010000000000000009,
+   "e_ref": 0.023333333333333317,
+   "bound": 0.035999999999999976,
+   "chance": null,
+   "device_value": 0.99,
+   "bf16_value": 0.9766666666666667,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S7.1",
+   "name": "dec_logits_1",
+   "d_dev": 0.02450304778044743,
+   "e_ref": 0.02714976954460102,
+   "bound": 0.040734654316901535,
+   "chance": 0.2800480921842109,
+   "device_value": 0.9754969522195526,
+   "bf16_value": 0.972850230455399,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S7.2",
+   "name": "dec_logits_2",
+   "d_dev": 0.01930747764529972,
+   "e_ref": 0.023486437181199138,
+   "bound": 0.03523965577179871,
+   "chance": 0.2644379388202237,
+   "device_value": 0.9806925223547003,
+   "bf16_value": 0.9765135628188009,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S7.3",
+   "name": "dec_logits_3",
+   "d_dev": 0.024657840249277196,
+   "e_ref": 0.030425628794495063,
+   "bound": 0.0456484431917426,
+   "chance": 0.22527720221728176,
+   "device_value": 0.9753421597507228,
+   "bf16_value": 0.9695743712055049,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S7.4",
+   "name": "dec_logits_4",
+   "d_dev": 0.034765236752658635,
+   "e_ref": 0.03727636134711432,
+   "bound": 0.05592454202067148,
+   "chance": 0.22336675757759372,
+   "device_value": 0.9652347632473414,
+   "bf16_value": 0.9627236386528857,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S7.5",
+   "name": "dec_logits_5",
+   "d_dev": 0.03519516683066859,
+   "e_ref": 0.038631704350750695,
+   "bound": 0.057957556526126046,
+   "chance": 0.1918145943445434,
+   "device_value": 0.9648048331693314,
+   "bf16_value": 0.9613682956492493,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S7.6",
+   "name": "dec_logits_6",
+   "d_dev": 0.05173844580103548,
+   "e_ref": 0.05903388914844143,
+   "bound": 0.08856083372266214,
+   "chance": 0.2518239596923847,
+   "device_value": 0.9482615541989645,
+   "bf16_value": 0.9409661108515586,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "S8",
+   "name": "boxes_raw",
+   "d_dev": 0.06391230970621109,
+   "e_ref": 0.06912696361541748,
+   "bound": 0.10569044542312622,
+   "chance": 0.2153184860944748,
+   "device_value": 0.06391230970621109,
+   "bf16_value": 0.06912696361541748,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "D1",
+   "name": "box_match",
+   "d_dev": 0.0,
+   "e_ref": 0.0,
+   "bound": 0.001,
+   "chance": null,
+   "device_value": 1.0,
+   "bf16_value": 1.0,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "D2",
+   "name": "matched_iou",
+   "d_dev": 0.0006649619891805347,
+   "e_ref": 0.0016098414219520851,
+   "bound": 0.004414762132928128,
+   "chance": null,
+   "device_value": 0.0006649619891805347,
+   "bf16_value": 0.0016098414219520851,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "D3",
+   "name": "score_diff",
+   "d_dev": 0.0064775943756103516,
+   "e_ref": 0.006537050008773804,
+   "bound": 0.011805575013160706,
+   "chance": null,
+   "device_value": 0.0064775943756103516,
+   "bf16_value": 0.006537050008773804,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F7.1",
+   "name": "dec_logits_1",
+   "d_dev": 0.000428010545227564,
+   "e_ref": 0.0006071648936238905,
+   "bound": 0.0009207473404358357,
+   "chance": null,
+   "device_value": 0.9995719894547724,
+   "bf16_value": 0.9993928351063761,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F7.2",
+   "name": "dec_logits_2",
+   "d_dev": 0.0006094394121073377,
+   "e_ref": 0.00114036982252963,
+   "bound": 0.001720554733794445,
+   "chance": null,
+   "device_value": 0.9993905605878927,
+   "bf16_value": 0.9988596301774704,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F7.3",
+   "name": "dec_logits_3",
+   "d_dev": 0.0013510958969885634,
+   "e_ref": 0.002387202494980478,
+   "bound": 0.0035908037424707173,
+   "chance": null,
+   "device_value": 0.9986489041030114,
+   "bf16_value": 0.9976127975050195,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F7.4",
+   "name": "dec_logits_4",
+   "d_dev": 0.0027952957540361423,
+   "e_ref": 0.004738740051392409,
+   "bound": 0.007118110077088614,
+   "chance": null,
+   "device_value": 0.9972047042459639,
+   "bf16_value": 0.9952612599486076,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F7.5",
+   "name": "dec_logits_5",
+   "d_dev": 0.0025708865916086454,
+   "e_ref": 0.004922419972532843,
+   "bound": 0.0073936299587992645,
+   "chance": null,
+   "device_value": 0.9974291134083914,
+   "bf16_value": 0.9950775800274672,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F7.6",
+   "name": "dec_logits_6",
+   "d_dev": 0.004195577011025131,
+   "e_ref": 0.009203169663594468,
+   "bound": 0.013814754495391702,
+   "chance": null,
+   "device_value": 0.9958044229889749,
+   "bf16_value": 0.9907968303364055,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "F8",
+   "name": "boxes_raw",
+   "d_dev": 0.011080250144004822,
+   "e_ref": 0.015367384999990463,
+   "bound": 0.025051077499985697,
+   "chance": null,
+   "device_value": 0.011080250144004822,
+   "bf16_value": 0.015367384999990463,
+   "note": null,
+   "boxes": null,
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "FD1",
+   "name": "box_match",
+   "d_dev": 0.0,
+   "e_ref": 0.0,
+   "bound": 0.001,
+   "chance": null,
+   "device_value": 1.0,
+   "bf16_value": 1.0,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "FD2",
+   "name": "matched_iou",
+   "d_dev": 0.0007634785031666036,
+   "e_ref": 0.0015288585515292885,
+   "bound": 0.004293287827293933,
+   "chance": null,
+   "device_value": 0.0007634785031666036,
+   "bf16_value": 0.0015288585515292885,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  },
+  {
+   "picture": "P3",
+   "row": "FD3",
+   "name": "score_diff",
+   "d_dev": 0.0023027658462524414,
+   "e_ref": 0.014628291130065918,
+   "bound": 0.02394243669509888,
+   "chance": null,
+   "device_value": 0.0023027658462524414,
+   "bf16_value": 0.014628291130065918,
+   "note": null,
+   "boxes": {
+    "device": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    },
+    "yardstick": {
+     "left_out": [
+      0,
+      0
+     ],
+     "unmatched_side": [],
+     "unmatched_ref": []
+    }
+   },
+   "box_error": null,
+   "verdict": "PASS"
+  }
+ ],
+ "ledger": [
+  {
+   "step": "refs",
+   "attempt": 1,
+   "status": "complete",
+   "detail": null,
+   "start": "2026-12-31 17:13:45 +0900",
+   "end": "2026-12-31 17:14:17 +0900"
+  },
+  {
+   "step": "device",
+   "attempt": 1,
+   "status": "complete",
+   "detail": null,
+   "start": "2026-12-31 17:14:27 +0900",
+   "end": "2026-12-31 17:15:38 +0900"
+  },
+  {
+   "step": "score",
+   "attempt": 1,
+   "status": "complete",
+   "detail": null,
+   "start": "2026-12-31 17:15:47 +0900",
+   "end": "2026-12-31 17:15:48 +0900"
+  }
+ ]
+}
